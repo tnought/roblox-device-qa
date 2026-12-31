@@ -10,14 +10,14 @@ For Codex:
 
 ```sh
 mkdir -p ~/.codex/skills
-git clone https://github.com/lucoile/roblox-device-qa.git ~/.codex/skills/roblox-device-qa
+git clone https://github.com/tnought/roblox-device-qa.git ~/.codex/skills/roblox-device-qa
 ```
 
 For Claude Code, use this destination instead:
 
 ```sh
 mkdir -p ~/.claude/skills
-git clone https://github.com/lucoile/roblox-device-qa.git ~/.claude/skills/roblox-device-qa
+git clone https://github.com/tnought/roblox-device-qa.git ~/.claude/skills/roblox-device-qa
 ```
 
 If the destination already exists, inspect it and merge intentionally before installing; do not overwrite existing work. Git refuses to clone into a nonempty destination.
